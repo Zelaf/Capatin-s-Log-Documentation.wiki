@@ -14,4 +14,5 @@
 [[Screenshots]]  
 [[Imgur]]  
 [[Colour Customisation]]  
-
+[[Directory Locations]]  
+[[Updates]]  
