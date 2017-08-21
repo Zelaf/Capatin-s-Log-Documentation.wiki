@@ -99,7 +99,7 @@ If the planet's **Radius** is known by CL2, it will be automatically filled in. 
 #### Material Rarity
 In Captain's Log, the rarity of a material is colour-coded;  
 **BLUE** : indicates Very Common materials.  
-**GREEN** : indicates Common materials.
-**YELLOW** : indicates Rare materials.
+**GREEN** : indicates Common materials.  
+**YELLOW** : indicates Rare materials.  
 **RED** : indicates Very Rare materials.  
 In both the Planet Panel and the Planet Information Panel, materials are listed in order of their availability on that planet. 
