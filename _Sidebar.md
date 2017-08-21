@@ -2,7 +2,6 @@
 [[Home]]  
 [[Summary]]  
 [[Installation]]  
-[[Upgrading]]  
 [[First Time Run]]  
 # Introduction  
 [[Main Window Basics]]  
@@ -15,4 +14,4 @@
 [[Imgur]]  
 [[Colour Customisation]]  
 [[Directory Locations]]  
-[[Updates]]  
+[[Updating]]  
